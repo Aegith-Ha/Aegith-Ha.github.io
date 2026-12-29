@@ -30,3 +30,7 @@ assets/js/dist
 *~
 .DS_Store
 Thumbs.db
+
+# Local preview server (start.sh / stop.sh)
+.server.pid
+.server.log
