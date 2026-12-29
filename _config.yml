@@ -227,6 +227,8 @@ exclude:
   - "package*.json"
   - start.sh
   - stop.sh
+  - .server.log
+  - .server.pid
 
 jekyll-archives:
   enabled: [categories, tags]
